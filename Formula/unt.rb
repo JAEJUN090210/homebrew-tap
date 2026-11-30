@@ -6,23 +6,23 @@ class Unt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/JAEJUN090210/Uranus-NetTools/releases/download/v1.1.2/unt-1.1.2-macos-arm64.tar.gz"
-      sha256 "0bfd4fc67a6971e992aa07461dd6ebcfde3116e4510af5523e4569f0b0f59f6d"
+      url "https://github.com/JAEJUN090210/Uranus-NetTools/releases/download/v1.2.2/unt-1.2.2-macos-arm64.tar.gz"
+      sha256 "18641d56946f39a406ebaaeef628636aba349a821396e9ee01b5394eef39887c"
     end
     on_intel do
-      url "https://github.com/JAEJUN090210/Uranus-NetTools/releases/download/v1.1.2/unt-1.1.2-macos-x64.tar.gz"
-      sha256 "5281e2634c7622ddb98b9a05e255e95d754a2a04b4156d949fe0f63ecd8701d6"
+      url "https://github.com/JAEJUN090210/Uranus-NetTools/releases/download/v1.2.2/unt-1.2.2-macos-x64.tar.gz"
+      sha256 "bb156a6440946db8fa5a25ac19dc44c4c0d23e34c65ab7afbe28c1858ea7d1a2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JAEJUN090210/Uranus-NetTools/releases/download/v1.1.2/unt-1.1.2-linux-arm64.tar.gz"
-      sha256 "d0a7df3fbf10b52545f4cd6ad524c5d787affaa9af5a0e9b74d22a31eedb8b43"
+      url "https://github.com/JAEJUN090210/Uranus-NetTools/releases/download/v1.2.2/unt-1.2.2-linux-arm64.tar.gz"
+      sha256 "735289b7156cff97e2230310a6b8025ca056b72efb1f6b32f74b7515006dbd4f"
     end
     on_intel do
-      url "https://github.com/JAEJUN090210/Uranus-NetTools/releases/download/v1.1.2/unt-1.1.2-linux-x64.tar.gz"
-      sha256 "4b5c71c0b93d13c67afb04f21b3c8c9d4e36c4cf5a94e69d43be6b0c225dccb4"
+      url "https://github.com/JAEJUN090210/Uranus-NetTools/releases/download/v1.2.2/unt-1.2.2-linux-x64.tar.gz"
+      sha256 "2b120843499b452bc267c563485754f999f0fa35cadc2162d4c08b1bcd13f054"
     end
   end
 
